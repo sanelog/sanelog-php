@@ -1,0 +1,13 @@
+{
+    "name": "sanelog/sanelog",
+    "description": "Sane log aggregation. Official PHP SDK coming soon — see sanelog.com",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://sanelog.com",
+    "autoload": {
+        "psr-4": { "Sanelog\\": "src/" }
+    },
+    "require": {
+        "php": ">=8.1"
+    }
+}
